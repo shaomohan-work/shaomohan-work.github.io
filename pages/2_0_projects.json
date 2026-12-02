@@ -7,7 +7,7 @@
       [
         "<div class=\"color-grid\">",
 
-        "<div class=\"color-item\" data-text=\"策展/研究\" onclick=\"showPage('curating')\" style=\"background-color: #FFA500;\">",
+        "<div class=\"color-item\" data-text=\"策展项目\" onclick=\"showPage('curating')\" style=\"background-color: #FFA500;\">",
         "</div>",
 
         "<div class=\"color-item\" data-text=\"制作支持/技术实践\" onclick=\"showPage('fabricating')\" style=\"background-color: #2ECC71;\">",
@@ -20,7 +20,7 @@
       [
         "<div class=\"color-grid\">",
 
-        "<div class=\"color-item\" data-text=\"CURATING & RESEARCH\" onclick=\"showPage('curating')\" style=\"background-color: #FFA500;\">",
+        "<div class=\"color-item\" data-text=\"CURATING\" onclick=\"showPage('curating')\" style=\"background-color: #FFA500;\">",
         "</div>",
 
         "<div class=\"color-item\" data-text=\"FABRICATING & TECHNICAL WORK\" onclick=\"showPage('fabricating')\" style=\"background-color: #2ECC71;\">",

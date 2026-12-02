@@ -26,7 +26,7 @@
         "<div class=\"color-item\" data-text=\"FABRICATING & TECHNICAL WORK\" onclick=\"showPage('fabricating')\" style=\"background-color: #2ECC71;\">",
         "</div>",
 
-        "<div class=\"color-item\" data-text=\"EXHIBITION INSTALLING\" onclick=\"showPage('installing')\" style=\"background-color: #3498db;\">",
+        "<div class=\"color-item\" data-text=\"INSTALLING\" onclick=\"showPage('installing')\" style=\"background-color: #3498db;\">",
         "</div>"
       ]
 }

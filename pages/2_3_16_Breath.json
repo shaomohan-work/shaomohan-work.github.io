@@ -1,0 +1,60 @@
+{
+      "id": "Breath",
+      "nav": false,
+      "title_zh": "野息",
+      "title_en": "Wild Breath",
+      "content_zh": 
+      [
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/1.JPG\" alt=\"野息\" style=\"max-width:100%;\">",
+        
+        "<br>",
+        "<br>",
+        "<h2>野息·吴文芳个展</h2>",
+        "<p>一坐一忘兴国路店，上海，2026</p>",
+        "<br>",
+
+        "<div class=\"photo-grid4\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/2.JPG\" alt=\"野息\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/3.JPG\" alt=\"野息\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/4.JPG\" alt=\"野息\">",
+        "</div>",
+
+        "<div class=\"photo-grid2\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/5.JPG\" alt=\"野息\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/6.JPG\" alt=\"野息\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/7.JPG\" alt=\"野息\">",
+        "</div>",
+
+        "<br>",
+        "<br>",
+        "<br>",
+        "<br>"
+      ],
+      "content_en":
+      [
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/1.JPG\" alt=\"Wild Breath\" style=\"max-width:100%;\">",
+        
+        "<br>",
+        "<br>",
+        "<h2>Wild Breath: Cindy Wu Solo Exhibition</h2>",
+        "<p>IN&OUT YI ZUO YI WANG, Shanghai, 2026</p>",
+        "<br>",
+
+        "<div class=\"photo-grid4\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/2.JPG\" alt=\"Wild Breath\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/3.JPG\" alt=\"Wild Breath\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/4.JPG\" alt=\"Wild Breath\">",
+        "</div>",
+
+        "<div class=\"photo-grid2\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/5.JPG\" alt=\"Wild Breath\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/6.JPG\" alt=\"Wild Breath\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/7.JPG\" alt=\"Wild Breath\">",
+        "</div>",
+
+        "<br>",
+        "<br>",
+        "<br>",
+        "<br>"
+      ]
+}

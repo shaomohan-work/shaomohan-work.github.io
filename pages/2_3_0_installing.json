@@ -7,6 +7,10 @@
       [
         "<div class=\"photo-grid\">",
 
+        "<div class=\"hover-zoom\" data-text=\"野息\" onclick=\"showPage('Breath')\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/2.JPG\" alt=\"野息\">",
+        "</div>",
+
         "<div class=\"hover-zoom\" data-text=\"隐形的伤口\" onclick=\"showPage('Wound')\">",
         "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_15_Wound/1.JPG\" alt=\"隐形的伤口\">",
         "</div>",
@@ -70,6 +74,10 @@
       "content_en": 
       [
         "<div class=\"photo-grid\">",
+
+        "<div class=\"hover-zoom\" data-text=\"Wild Breath\" onclick=\"showPage('Breath')\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/2.JPG\" alt=\"Wild Breath\">",
+        "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"Unseen Wound\" onclick=\"showPage('Wound')\">",
         "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_15_Wound/1.JPG\" alt=\"Unseen Wound\">",

@@ -8,15 +8,15 @@
         "<div class=\"photo-grid\">",
 
         "<div class=\"hover-zoom\" data-text=\"Whose Y2K Body?\" onclick=\"showPage('Y2K')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_7_Y2K/1.jpg\" alt=\"Whose Y2K Body?\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_7_Y2K/1.JPG\" alt=\"Whose Y2K Body?\">",
         "</div>",
         
         "<div class=\"hover-zoom\" data-text=\"12冥想屋—盐\" onclick=\"showPage('Salt')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_8_Salt/4.jpg\" alt=\"12冥想屋—盐\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_8_Salt/4.JPG\" alt=\"12冥想屋—盐\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"回旋\" onclick=\"showPage('Weaving')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_6_Weaving/2.jpg\" alt=\"回旋\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_6_Weaving/2.JPG\" alt=\"回旋\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"编织计划\" onclick=\"showPage('Woven')\">",
@@ -24,19 +24,19 @@
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"茶之路：一片树叶的全球化交织\" onclick=\"showPage('Tea')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_4_Tea/1.jpg\" alt=\"茶之路\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_4_Tea/1.JPG\" alt=\"茶之路\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"陷阱（那些转瞬之物）\" onclick=\"showPage('Trap')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_3_Trap/1.jpg\" alt=\"陷阱\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_3_Trap/1.JPG\" alt=\"陷阱\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"岸\" onclick=\"showPage('Shore')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_2_Shore/1.jpg\" alt=\"岸\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_2_Shore/1.JPG\" alt=\"岸\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"系统I\" onclick=\"showPage('System')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_1_System/4.jpg\" alt=\"系统I\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_1_System/4.JPG\" alt=\"系统I\">",
         "</div>"
       ],
       "content_en": 
@@ -44,15 +44,15 @@
         "<div class=\"photo-grid\">",
 
         "<div class=\"hover-zoom\" data-text=\"Whose Y2K Body?\" onclick=\"showPage('Y2K')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_7_Y2K/1.jpg\" alt=\"Whose Y2K Body?\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_7_Y2K/1.JPG\" alt=\"Whose Y2K Body?\">",
         "</div>",
         
         "<div class=\"hover-zoom\" data-text=\"12 Meditation Chambers — Salt\" onclick=\"showPage('Salt')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_8_Salt/4.jpg\" alt=\"12 Meditation Chambers — Salt\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_8_Salt/4.JPG\" alt=\"12 Meditation Chambers — Salt\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"Weaving the Dharma Wheel\" onclick=\"showPage('Weaving')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_6_Weaving/2.jpg\" alt=\"Weaving the Dharma Wheel\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_6_Weaving/2.JPG\" alt=\"Weaving the Dharma Wheel\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"The Woven Project\" onclick=\"showPage('Woven')\">",
@@ -60,19 +60,19 @@
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"Way of Tea: The Globalisation of A Leaf\" onclick=\"showPage('Tea')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_4_Tea/1.jpg\" alt=\"Way of Tea\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_4_Tea/1.JPG\" alt=\"Way of Tea\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"Trap (Those Ephemeral Things)\" onclick=\"showPage('Trap')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_3_Trap/1.jpg\" alt=\"Trap\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_3_Trap/1.JPG\" alt=\"Trap\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"The Shore\" onclick=\"showPage('Shore')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_2_Shore/1.jpg\" alt=\"The Shore\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_2_Shore/1.JPG\" alt=\"The Shore\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"SYSTEM I\" onclick=\"showPage('System')\">",
-        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_1_System/4.jpg\" alt=\"System I\">",
+        "<img src=\"resources/2_0_projects/2_2_0_fabricating/2_2_1_System/4.JPG\" alt=\"System I\">",
         "</div>"
       ]
 }

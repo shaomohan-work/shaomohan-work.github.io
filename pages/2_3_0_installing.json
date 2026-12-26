@@ -8,7 +8,7 @@
         "<div class=\"photo-grid\">",
 
         "<div class=\"hover-zoom\" data-text=\"野息\" onclick=\"showPage('Breath')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/2.jpg\" alt=\"野息\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_16_Breath/2.JPG\" alt=\"野息\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"隐形的伤口\" onclick=\"showPage('Wound')\">",
@@ -24,15 +24,15 @@
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"RCA2023\" onclick=\"showPage('RCA2023')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_12_RCA2023/1.jpg\" alt=\"RCA2023\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_12_RCA2023/1.JPG\" alt=\"RCA2023\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"人逝间\" onclick=\"showPage('Underworld')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_11_Underworld/1.jpg\" alt=\"人逝间\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_11_Underworld/1.JPG\" alt=\"人逝间\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"石榴的颜色\" onclick=\"showPage('Pomegranates')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_10_Pomegranates/1.jpg\" alt=\"石榴的颜色\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_10_Pomegranates/1.JPG\" alt=\"石榴的颜色\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"当心空隙\" onclick=\"showPage('Gap')\">",
@@ -44,27 +44,27 @@
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"地下器官\" onclick=\"showPage('Organ')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_7_Organ/8.jpg\" alt=\"地下器官\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_7_Organ/8.JPG\" alt=\"地下器官\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"据说……\" onclick=\"showPage('Said')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_6_Said/2.jpg\" alt=\"据说……\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_6_Said/2.JPG\" alt=\"据说……\">",
         "</div>",
         
         "<div class=\"hover-zoom\" data-text=\"消失的旷野\" onclick=\"showPage('Spaciousness')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_5_Spaciousness/5.jpg\" alt=\"消失的旷野\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_5_Spaciousness/5.JPG\" alt=\"消失的旷野\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"仰泳\" onclick=\"showPage('Backstroke')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_4_Backstroke/3.jpg\" alt=\"仰泳\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_4_Backstroke/3.JPG\" alt=\"仰泳\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"一个人的房间\" onclick=\"showPage('Room')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_3_Room/1.jpg\" alt=\"一个人的房间\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_3_Room/1.JPG\" alt=\"一个人的房间\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"缺席的痕迹\" onclick=\"showPage('Traces')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_2_Traces/1.jpg\" alt=\"缺席的痕迹\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_2_Traces/1.JPG\" alt=\"缺席的痕迹\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"玩乐时间\" onclick=\"showPage('Fun')\">",
@@ -92,15 +92,15 @@
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"RCA2023\" onclick=\"showPage('RCA2023')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_12_RCA2023/1.jpg\" alt=\"RCA2023\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_12_RCA2023/1.JPG\" alt=\"RCA2023\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"To the Underworld\" onclick=\"showPage('Underworld')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_11_Underworld/1.jpg\" alt=\"To the Underworld\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_11_Underworld/1.JPG\" alt=\"To the Underworld\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"The Colour of Pomegranates\" onclick=\"showPage('Pomegranates')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_10_Pomegranates/1.jpg\" alt=\"The Colour of Pomegranates\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_10_Pomegranates/1.JPG\" alt=\"The Colour of Pomegranates\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"Mind the Gap\" onclick=\"showPage('Gap')\">",
@@ -112,27 +112,27 @@
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"Subterranean Organ\" onclick=\"showPage('Organ')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_7_Organ/8.jpg\" alt=\"Subterranean Organ\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_7_Organ/8.JPG\" alt=\"Subterranean Organ\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"It Is Said That...\" onclick=\"showPage('Said')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_6_Said/2.jpg\" alt=\"It Is Said That...\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_6_Said/2.JPG\" alt=\"It Is Said That...\">",
         "</div>",
         
         "<div class=\"hover-zoom\" data-text=\"Fading Spaciousness\" onclick=\"showPage('Spaciousness')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_5_Spaciousness/5.jpg\" alt=\"Fading Spaciousness\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_5_Spaciousness/5.JPG\" alt=\"Fading Spaciousness\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"Backstroke\" onclick=\"showPage('Backstroke')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_4_Backstroke/3.jpg\" alt=\"Backstroke\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_4_Backstroke/3.JPG\" alt=\"Backstroke\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"A Room of One's Own\" onclick=\"showPage('Room')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_3_Room/1.jpg\" alt=\"A Room of One's Own\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_3_Room/1.JPG\" alt=\"A Room of One's Own\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"Absent Traces\" onclick=\"showPage('Traces')\">",
-        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_2_Traces/1.jpg\" alt=\"Absent Traces\">",
+        "<img src=\"resources/2_0_projects/2_3_0_installing/2_3_2_Traces/1.JPG\" alt=\"Absent Traces\">",
         "</div>",
 
         "<div class=\"hover-zoom\" data-text=\"It's all fun until...\" onclick=\"showPage('Fun')\">",
